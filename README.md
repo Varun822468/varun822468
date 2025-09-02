@@ -69,7 +69,7 @@ From clean **frontend interfaces** to strong **backend systems**, I create digit
 ---
 
 📫 **Let’s Connect**  
-[📧 Email Me](mailto:varunvaru297@gmail.com) • [💼 LinkedIn]([https://www.linkedin.com/in/your-linkedin/](https://www.linkedin.com/in/varun-t-b-8a454931b/)) • 
+[📧 Email Me](mailto:varunvaru297@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/varun-t-b-8a454931b/) • 
 
 ---
 
